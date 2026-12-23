@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated test artifacts
+.coverage
+htmlcov/
+junit.xml
+pytest_tmp/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Local SQLite databases and WAL/SHM/journal files (anywhere in repo)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+
+# Archives and temporary backup artifacts
+*.zip
+*.tar.gz
+*.bak
+
+# Uploaded, approved, and rejected enterprise documents (keep out of VCS)
+data/uploads/*
+!data/uploads/.gitkeep
+data/approved/*
+!data/approved/.gitkeep
+data/rejected/*
+!data/rejected/.gitkeep
+data/database/*
+!data/database/.gitkeep
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
