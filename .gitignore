@@ -47,6 +47,8 @@ data/rejected/*
 !data/rejected/.gitkeep
 data/database/*
 !data/database/.gitkeep
+data/datasets/*
+!data/datasets/.gitkeep
 
 # OS / IDE files
 .DS_Store
