@@ -1,5 +1,8 @@
-# Minimal Week 01 dependencies only — no LLM, vector DB, or cloud packages.
+# Minimal Week 01 + Week 02 dependencies — no LLM, vector DB, or cloud packages.
 streamlit==1.69.0
 pandas==2.3.3
 pydantic==2.13.4
 pytest==8.4.2
+pymupdf==1.28.2
+python-docx==1.2.0
+openpyxl==3.1.5

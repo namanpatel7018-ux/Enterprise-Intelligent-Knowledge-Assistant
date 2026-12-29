@@ -49,6 +49,8 @@ data/database/*
 !data/database/.gitkeep
 data/datasets/*
 !data/datasets/.gitkeep
+data/extracted/*
+!data/extracted/.gitkeep
 
 # OS / IDE files
 .DS_Store
